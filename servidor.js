@@ -1,2 +1,2 @@
 /* URL vigente del servidor de FilaCero (la actualiza deploy/windows/publicar-url-asesor.ps1). */
-window.filaCeroServidor = { api: "https://franchise-dodge-portion-wayne.trycloudflare.com" };
+window.filaCeroServidor = { api: "https://ozone-albany-thinkpad-relevance.trycloudflare.com" };
